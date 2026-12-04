@@ -218,3 +218,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+NN/assets/fashion-mnist_test.csv
+NN/assets/fashion-mnist_train.csv
